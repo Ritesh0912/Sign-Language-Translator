@@ -205,3 +205,17 @@ cython_debug/
 marimo/_static/
 marimo/_lsp/
 __marimo__/
+
+# ML / Model files
+*.pkl
+*.pickle
+*.h5
+
+# Logs
+*.log
+
+# Environment files
+.env
+
+# Mac / system files
+.DS_Store
