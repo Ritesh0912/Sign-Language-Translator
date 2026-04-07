@@ -1,6 +1,5 @@
 # I am using mediapipe as a hand detector and landmark detector and a Random Forest classifier as sign classifier.
 
-
 import pickle
 import numpy as np
 from sklearn.ensemble import RandomForestClassifier
@@ -10,7 +9,7 @@ from sklearn.metrics import accuracy_score
 # Load data from the pickle file
 data_dict = pickle.load(open('./data.pickle', 'rb'))
 
-# Extract data and labelsx
+# Extract data and labels   
 data = np.asarray(data_dict['data'])
 labels = np.asarray(data_dict['labels'])
 
